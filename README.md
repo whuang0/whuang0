@@ -4,6 +4,13 @@
 
 ---
 
+### Stack
+
+`Python` `C++` `Swift` `SQL` `FastAPI` `PostgreSQL` `Docker` `PyTorch` `TensorFlow`
+
+
+---
+
 ### Projects
 
 **[k-NN Search Engine](https://github.com/whuang0/knn-search-engine-cpp)** `C++`  
@@ -18,12 +25,9 @@ Batch + incremental workflows with 99.9% job success rate on 5M+ row datasets
 **[Meal Classifier](https://devpost.com/software/foodi-ndszy1)** `TensorFlow · React`  
 92% accuracy food image classifier — 2nd place @ HackBU 2024
 
----
-
-### Stack
-
-`Python` `C++` `Swift` `SQL` `FastAPI` `PostgreSQL` `Docker` `PyTorch` `TensorFlow`
+**[Crazyflie Docker](https://github.com/whuang0/crazyflie-docker)** `Python · Docker`  
+Containerized UAV flight software for synchronous multi-drone experiments
 
 ---
 
-[LinkedIn](https://www.linkedin.com/in/whuang0/) · [DevPost](https://devpost.com/software/foodi-ndszy1)
+[LinkedIn](https://www.linkedin.com/in/whuang0/)
